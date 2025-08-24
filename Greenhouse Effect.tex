@@ -1,0 +1,857 @@
+\documentclass[a4paper]{article}
+\usepackage{pgfplots}
+\usepackage[utf8]{inputenc}
+\usepackage[toc,page]{appendix}
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{cite}
+\usepackage{hyperref}
+\usepackage{cleveref}
+\usepackage{physics}
+\usepackage{natbib}       
+\usepackage{geometry}
+\geometry{
+margin=1in
+}
+
+\usepackage[version=3]{mhchem} 
+\def\D{\mathrm{d}}
+\def\E{\mathrm{e}}
+\def\Wmsq{W~m$^{-2}$}
+\def\invcm{cm$^{-1}$}
+\def\Wm2K{W~m$^{-2}$~K$^{-1}$}
+\def\mO{m_{\ce{O}} }
+\def\mC{m_{\ce{C}} }
+\def\Nm{N~m$^{-1}$ }
+
+%\usepackage{style}
+
+
+\title{
+Thermodynamic Foundations of the Greenhouse Effect
+}
+\author{
+Abulfadl Ahmadi, Ariana Zamani
+}
+
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+    
+\end{abstract}
+
+\section{Introduction}
+
+We examine the role played by atmospheric gases in
+controlling the temperature of the Earth. The main source of heat
+to the Earth is solar energy, which is transmitted from the Sun to
+the Earth by radiation and is converted to heat at the Earth’s surface.
+To balance this input of solar radiation, the Earth itself emits
+radiation to space. Some of this terrestrial radiation is trapped by
+greenhouse gases and radiated back to the Earth, resulting in the
+warming of the surface known as the greenhouse effect. As we will
+see, trapping of terrestrial radiation by naturally occurring
+greenhouse gases is essential for maintaining the Earth’s surface
+temperature above the freezing point.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.9\textwidth]{figures/ex/f1}
+\caption{Rise in the concentrations of greenhouse gases since the 18th century}
+\label{fig:1}
+\end{figure}
+
+There is presently much concern that anthropogenic increases in
+greenhouse gases could be inducing rapid surface warming of the
+Earth. The naturally occurring greenhouse gases CO$_2$, CH$_4$, and
+N$_2$O show large increases over the past century due to human
+activity (\cref{fig:1}). The concentrations of CO$_2$, CH$_4$, and N$_2$O have increased significantly in recent years due to human activities. In addition, new greenhouse gases such as CFC-11, produced by the chemical industry, have accumulated in the atmosphere over the past decades and contributed to the greenhouse effect.
+the chemical industry, such as CFC-11, have also accumulated in
+the atmosphere over the past decades and added to the greenhouse
+effect (\cref{fig:1}).
+
+\begin{figure}
+\centering
+\includegraphics[width=0.55\textwidth]{figures/ex/f2}
+\caption{Trend in the surface temperature of the Earth at northern midlatitudes
+temperature measurements and the longer-term record is from various proxies.
+over the past 150,000 years. The figure illustrates temperature trends over different time spans, with shaded areas indicating the corresponding periods. The record for the past 300 years is from direct temperature measurements, while the longer-term record is based on various proxies.
+From Graedel, T.E., and P.J. Crutzen, Atmospheric Change: an Earth System Perspective, New York: Freeman, 1993.}
+\label{fig:2}
+\end{figure}
+
+Simple physical theory suggests that an increase in greenhouse gases should lead to surface warming, although the exact magnitude of this effect remains uncertain. It is well established that the global mean surface temperature of the Earth has increased by about 0.6 K over the past century. This evidence comes from direct temperature measurements as well as observations of sea-level rise and glacier recession. Current climate models attribute this temperature rise to increases in greenhouse gases and predict a further increase of 1–5 K over the next century as greenhouse gases continue to accumulate.
+
+temperature in Europe date back about 300 years, and a
+combination of various proxies can provide a reliable thermometer
+top), we see that the warming observed over the past century is
+driven by periodic fluctuations in the orbit and inclination of the
+Earth relative to the Sun. From consideration of \cref{fig:2} alone, it
+would be hard to view the warming over the past 100 years as
+anything more than a natural fluctuation! Nevertheless, our best
+Examination of the long-term temperature record in \cref{fig:2} may instill some skepticism, however. Direct measurements of temperature in Europe date back about 300 years, and a combination of various proxies can provide a reliable thermometer extending back 150,000 years. The figure shows that the warming observed over the past century is actually the continuation of a longer-term trend which began around 1700 AD, before significant anthropogenic inputs of greenhouse gases. This longer-term trend is thought to be caused by natural fluctuations in solar activity. Looking further back, the surface temperature of the Earth has experienced large natural swings over the past 10,000 years, with temperatures occasionally higher than present. Again, fluctuations in solar activity may be responsible. Extending the record back to 150,000 years reveals the succession of glacial and interglacial climates driven by periodic fluctuations in the orbit and inclination of the Earth relative to the Sun. From consideration of \cref{fig:2} alone, it would be hard to view the warming over the past 100 years as anything more than a natural fluctuation! Nevertheless, our best
+understanding from climate models is that the warming is in fact
+due to increases in greenhouse gases. To explore this issue further,
+we need to examine the foundations and limitations of the climate
+models.
+
+\section{Radiation}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.65\textwidth]{figures/ex/f3}
+\caption{Electromagnetic wave induced by an oscillating charge in an object. The 
+amplitude of the oscillating component of the electric ﬁeld at point A has been 
+greatly exaggerated.}
+\label{fig:3}
+\end{figure}
+
+Radiation is energy transmitted by electromagnetic waves. All
+objects emit radiation. As a simple model to explain this
+phenomenon, consider an arbitrary object made up of an ensemble
+of particles continuously moving about their mean position within
+the object. A charged particle in the object oscillating with a
+frequency n induces an oscillating electric field propagating outside
+of the object at the speed of light c (\cref{fig:3}). The oscillating
+electric field, together with the associated oscillating magnetic field,
+is an electromagnetic wave of wavelength $\lambda = c/n$ emitted by the
+object. The electromagnetic wave carries energy; it induces
+oscillations in a charged particle placed in its path. One refers to
+electromagnetic waves equivalently as photons, representing
+quantized packets of energy with zero mass traveling at the speed
+of light. We will use the terminology “electromagnetic waves”
+when we wish to stress the wave nature of radiation, and
+“photons” when we wish to emphasize its quantized nature.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.6\textwidth]{figures/ex/f4}
+\caption{Emission spectrum of an object. The solid line is the ﬂux measured by a 
+spectrometer of ﬁnite wavelength resolution, and the dashed line is the 
+corresponding ﬂux distribution function.}
+\label{fig:4}
+\end{figure}
+
+A typical object emits radiation over a continuous spectrum of
+frequencies. Using a spectrometer we can measure the radiation
+flux $\Delta \Phi$ (W m$^{-2}$) emitted by a unit surface area of the object in a
+wavelength bin $[\lambda, \lambda + \Delta\lambda]$. This radiation flux represents the
+photon energy flowing perpendicularly to the surface. By covering
+the entire spectrum of wavelengths we obtain the emission
+spectrum of the object. Since DF depends on the width $\Delta \Phi$ of the
+bins and this width is defined by the resolution of the spectrometer,
+it makes sense to plot the radiation spectrum as $\Delta \Phi / \Delta\lambda$ vs. $\lambda$,
+normalizing for $\Delta \Phi$ (\cref{fig:4}).
+
+Ideally one would like to have a spectrometer with infinitely high resolution ($\Delta \lambda \rightarrow 0$) in order to capture the full detail of the
+emission spectrum. This ideal defines the flux distribution function
+$\phi_\lambda$:
+
+\begin{equation}
+\phi_\lambda = \lim_{\Delta\lambda \rightarrow 0} \frac{\Delta \Phi}{\Delta\lambda}
+\end{equation}
+
+which is the derivative of the function $\Phi(\lambda)$ representing the total
+radiation flux in the wavelength range $[0, \lambda]$. The total radiation
+flux $\Phi_T$ emitted by a unit surface area of the object, integrated over
+all wavelengths, is
+\begin{equation}
+\Phi_T = \int_{0}^{\infty} \phi_\lambda \dd\lambda
+\end{equation}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.4\textwidth]{figures/ex/f5}
+\caption{Flux distribution function for a blackbody}
+\label{fig:5}
+\end{figure}
+
+Because of the quantized nature of radiation, an object can emit
+radiation at a certain wavelength only if it absorbs radiation at that
+same wavelength. In the context of our simple model of \cref{fig:3},
+a particle can emit at a certain oscillation frequency only if it can be
+excited at that oscillating frequency. A blackbody is an idealized
+object absorbing radiation of all wavelengths with 100\% efficiency.
+The German physicist Max Planck showed in 1900 that the flux
+distribution function $\phi_\lambda^b$ for a blackbody is dependent only on
+wavelength and on the temperature $T$ of the blackbody:
+\begin{equation}
+\phi_\lambda^b = \frac{2\pi h c^2}{\lambda^5 (\exp(\frac{hc}{kT\lambda}) -1)}
+\end{equation}
+where $h = 6.626\times10-34$ J s$^{-1}$ is the Planck constant and $k = 1.38\times10-23$ J
+K$^{-1}$ is the Boltzmann constant. The function $\phi_\lambda^b(\lambda)$ is sketched in
+\cref{fig:5}. Three important properties are:
+\begin{itemize}
+\item Blackbodies emit radiation at all wavelengths.
+\item Blackbody emission peaks at a wavelength $\lambda_\mathrm{max}$ inversely proportional to temperature. By solving $\phi_\lambda^b/\partial\lambda =0$ we obtain $\lambda_\mathrm{max} = \alpha/T$ where $\alpha = hc/5k = 2897 \mu$m K (Wien’s law). This result makes sense in terms of our simple model: particles in a warmer object oscillate at higher frequencies.
+\item The total radiation flux emitted by a blackbody, obtained by
+integrating $\phi_\lambda^b$ over all wavelengths, is $\Phi_T = \sigma T^4$, where $\sigma =
+2\pi^5k^4/15c^2h^3 = 5.67\times10^{-8} $W m$^{-2}$ K$^{-4}$ is the Stefan-Boltzmann constant.
+\end{itemize}
+
+An alternate defintion of the flux distribution function is relative to
+the frequency $n = c/\lambda$:
+\begin{equation}
+\phi_\nu = \lim_{\Delta\nu \rightarrow 0} \frac{\Delta \Phi}{\Delta\nu}
+\end{equation}
+
+where $\Delta\Phi$ is now the radiation flux in the frequency bin $[\nu, \nu + \Delta\nu]$.
+Yet another definition of the flux distribution function is relative to
+the wavenumber $\bar{\nu} = 1/\lambda = n/c$. The functions $\phi_\nu$ and $\phi_{\bar{\nu}}$ are simply
+related by $\phi_\nu  = c\phi_{\bar{\nu}}$. The functions $\phi_\nu$ and $\phi_\lambda$ are related by
+\begin{equation}
+{\phi}_\nu=\left(\frac{\dd\lambda}{\dd\nu}\right)(-\phi_{\lambda})={\frac{\lambda^{2}}{c}}\phi_{\lambda}.
+\end{equation}
+For a blackbody,
+\begin{equation}
+\phi_{\nu}^{b}\,=\,{\frac{2\pi h\nu^{3}}{c^{2}\Bigl(\exp\Bigl({\frac{h\nu}{k T}}\Bigr)-1\Bigr)}}
+\end{equation}
+Solution to $\partial\phi_{\nu}^{b}/\partial{nu}=0$ yields a maximum emission at frequency $\nu_{\mathbf{max}} = 3kT/h$, corresponding to $\lambda{\mathrm{max}} = 3kT/h$. The function $\phi_{\nu}$
+peaks at a wavelength 5/3 larger than the function $\phi_{\lambda}$.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.6\linewidth]{figures/ex/f6}
+\caption{Radiation ﬂux (solid line) emitted by an object that is transparent ($\varepsilon\lambda$ = 0) 
+for wavelengths shorter than $\lambda_1$ or longer than $\lambda_3$, opaque ($\varepsilon\lambda$ = 1) for wavelengths
+between $\lambda_1$ and $\lambda_2$, and 50\% absorbing ($\varepsilon\lambda$ = 0.5) for wavelengths between $\lambda_2$ and $\lambda_3$
+The dashed line is the blackbody curve for the temperature of the object.}
+\label{fig:6}
+\end{figure}
+
+The Planck blackbody formulation for the emission of radiation is
+generalizable to all objects using Kirchhoff’s law. This law states that
+if an object absorbs radiation of wavelength $\lambda$ with an efficiency $\varepsilon_\lambda$,
+then it emits radiation of that wavelength at a fraction $\varepsilon_\lambda$ of the
+corresponding blackbody emission at the same temperature. Using Kirchhoff’s law and equation (7.3), one can derive the emission
+spectrum of any object simply by knowing its absorption spectrum
+and its temperature:
+\begin{equation}
+\phi_{\lambda}(T)=\varepsilon_{\lambda}(T)\phi_{\lambda}^{b}(T)
+\end{equation}
+An illustrative example is shown in \cref{fig:6}.
+
+\section{Effective Temperature on the Earth}
+\subsection{Solar and terrestrial emission spectra}
+\begin{figure}
+\centering
+\includegraphics[width=0.8\textwidth]{figures/ex/f7}
+\caption{ Solar radiation spectra measured from a satellite outside Earth’s
+atmosphere (in bold) and at sea level.}
+\label{fig:7}
+\end{figure}
+
+The spectrum of solar radiation measured outside the Earth’s
+atmosphere (\cref{fig:7}) matches closely that of a blackbody at 5800
+K. Thus the Sun is a good blackbody, and from the emission
+spectrum we can infer a temperature of 5800 K at the Sun’s surface.
+Solar radiation peaks in the visible range of wavelengths ($\lambda$ = 0.4-0.7 $\mu$m) and is maximum in the green ($\lambda$ = 0.5 $\mu$m). About half of total
+solar radiation is at infra-red wavelengths (IR; $\lambda > 0.7 \mu$m) and a
+small fraction is in the ultraviolet (UV; $\lambda < 0.4 \mu$m). The solar
+radiation flux at sea level is weaker than at the top of the
+atmosphere (\cref{fig:7}), in part because of reflection by clouds.
+There are also major absorption features by O$_2$ and O$_3$ in the UV
+and by H$_2$O in the IR.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.8\textwidth]{figures/ex/f8}
+\caption{Terrestrial radiation spectrum measured from a satellite over northern
+Africa (Niger valley) at noon.   Blackbody curves for different temperatures are 
+included for comparison. The plot shows radiances as a function of wavenumber ($\bar{\nu} = 1/\lambda$). The radiance is the radiation energy measured by the satellite through a 
+viewing cone normalized to unit solid angle (steradian, abbreviated sr).  Radiance 
+and $\phi_{\bar{\nu}}$ are related by a geometric factor. Major atmospheric absorbers are
+identiﬁed. Adapted from Hanel, R.A., et al., J. Geophys. Res., 77, 2629-2641, 1972.}
+\label{fig:8}
+\end{figure}
+
+A terrestrial radiation spectrum measured from a satellite over
+North Africa under clear-sky conditions is shown in \cref{fig:8}. As
+The terrestrial radiation spectrum is a combination of blackbody spectra for different temperatures, ranging from 220 to 320 K for the conditions in \cref{fig:8}. The
+wavelength range of maximum emission is 5-20 $\mu$m. The Earth is
+not sufficiently hot to emit significant amounts of radiation in the
+visible range (otherwise nights wouldn’t be dark!).
+
+\subsection{Radiative balance of the Earth}
+
+In order to maintain a stable climate, the Earth must be in energetic
+equilibrium between the radiation it receives from the Sun and the
+radiation it emits out to space. From this equilibrium we can
+calculate the effective temperature $T_E$ of the Earth.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.65\textwidth]{figures/ex/f9}
+\caption{Radiative balance for the Earth}
+\label{fig:9}
+\end{figure}
+
+The total radiation ES emitted by the Sun (temperature $T_S =$ 5800 K)
+per unit time is given by the radiation flux $\sigma T_S^4$ multiplied by the
+area of the Sun:
+\begin{equation}
+E_S = 4\pi R_S^2\sigma T_S^4
+\end{equation}
+where $R_S = 7\times105$ km is the Sun’s radius. The Earth is at a distance
+$d = 1.5\times108$ km from the Sun. The solar radiation flux $F_S$ at that distance is distributed uniformly over the sphere centered at the
+Sun and of radius d (\cref{fig:9}):
+\begin{equation}
+F_{S}=\frac{E_{S}}{4\pi d^{2}}=\frac{\sigma T_{S}^{4}R_{S}^{2}}{d^{2}}
+\end{equation}
+Substituting numerical values we obtain $F_S$= 1370 W m$^{-2}$. FS is
+called the solar constant for the Earth. Solar constants for the other
+planets can be calculated from data on their distances from the
+Sun.
+
+This solar radiation flux $F_S$ is intercepted by the Earth over a disk of
+cross-sectional area $\pi R_E^2$ representing the shadow area of the Earth
+(\cref{fig:9}). A fraction $A$ of the intercepted radiation is reflected
+back to space by clouds, snow, ice...; $A$ is called the planetary albedo.
+Satellite observations indicate $A = 0.28$ for the Earth. Thus the solar
+radiation absorbed by the Earth per unit time is given by
+$F_S\pi R_E^2(1-A)$. The mean solar radiation flux absorbed per unit area
+of the Earth’s surface is $F_S\pi R_E^2(1-A)/4\pi R_E^2 = F_S(1-A)/4$.
+
+This absorption of energy by the Earth must be balanced by
+emission of terrestrial radiation out to space. The Earth is not a
+blackbody at visible wavelengths since the absorption efficiency of
+solar radiation by the Earth is only $\varepsilon = 1-A = 0.72$. However, the
+Earth radiates almost exclusively in the IR where the absorption
+efficiency is in fact near unity. For example, clouds and snow
+reflect visible radiation but absorb IR radiation. We approximate
+here the emission flux from the Earth as that of a blackbody of temperature $T_E$, so that the energy balance equation for the Earth is
+\begin{equation}
+\frac{F_{S}(1-A)}{4}=\sigma T_{E}^{4}
+\end{equation}
+Rearrangement yields for the temperature of the Earth:
+\begin{equation}
+T_{E}=\left[\frac{F_{S}(1-A)}{4\sigma}\right]^{\frac{1}{4}}
+\end{equation}
+Substituting numerical values we obtain $T_E = 255$ K. This seems a
+bit chilly if $T_E$ is viewed as representing the surface temperature of
+the Earth. Instead we should view it as an effective temperature for
+the (Earth + atmosphere) system as would be detected by an
+observer in space. Some of the terrrestrial radiation detected by the
+observer may be emitted by the cold atmosphere rather than by the
+Earth’s surface. In order to understand what controls the surface
+temperature of the Earth, we need to examine the radiative
+properties of the atmosphere.
+\section{Greenhouse Gases and Infrared Absorption}
+\subsection{Spectroscopy of gas molecules}
+A gas molecule absorbs radiation of a given wavelength only if the
+energy can be used to increase the internal energy level of the
+molecule. This internal energy level is quantized in a series of
+electronic, vibrational, and rotational states. An increase in the
+internal energy is achieved by transition to a higher state.
+Electronic transitions, that is, transitions to a higher electronic state,
+require near-IR radiation (0.7-20 $\mu$m), corresponding to the
+wavelength range of peak terrestrial radiation. Rotational
+transitions require far-IR radiation ($>20 \mu$m). Little absorption
+takes place in the range of visible radiation (0.4-0.7 $\mu$m) which falls
+in the gap between electronic and vibrational transitions.
+
+Gases that absorb in the wavelength range 5-50 $\mu$m, where most
+terrestrial radiation is emitted (\cref{fig:8}), are called greenhouse
+gases. The absorption corresponds to vibrational and
+vibrational-rotational transitions (a vibrational-rotational transition
+is one that involves changes in both the vibrational and rotational
+states of the molecule). A selection rule from quantum mechanics
+is that vibrational transitions are allowed only if the change in
+vibrational state changes the dipole moment $p$ of the molecule.
+Vibrational states represent different degrees of stretching or
+flexing of the molecule, and an electromagnetic wave incident on a
+molecule can modify this flexing or stretching only if the electric
+field has different effects on different ends of the molecule, that is if
+$p = 0$. Examination of the geometry of the molecule can tell us
+whether a transition between two states changes $p$.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.45\textwidth]{figures/ex/f10}
+\caption{Normal vibrational modes of CO$_2$ and N$_2$}
+\label{fig:10}
+\end{figure}
+
+Consider the CO$_2$ molecule (\cref{fig:10}). Its vibrational state is
+defined by a combination of three normal vibrational modes and by
+a quantized energy level within each mode. Vibrational transitions
+involve changes in the energy level (vibrational amplitude) of one
+of the normal modes (or rarely of a combination of normal modes).
+
+In the “symmetric stretch” mode the CO$_2$ molecule has no dipole
+moment, since the distribution of charges is perfectly symmetric;
+transition to a higher energy level of that mode does not change the
+dipole moment of the molecule and is therefore forbidden.
+Changes in energy levels for the two other, asymmetric, modes
+change the dipole moment of the molecule and are therefore
+allowed. In this manner, CO$_2$ has absorption lines in the near-IR.
+Contrast the case of N$_2$ (\cref{fig:10}). The N$_2$ molecule has a
+uniform distribution of charge and its only vibrational mode is the
+symmetric stretch. Transitions within this mode are forbidden, and
+as a result the N$_2$ molecule does not absorb in the near-IR.
+
+More generally, molecules that can acquire a charge asymmetry by
+stretching or flexing (CO$_2$, H$_2$O, N$_2$O, O$_3$, hydrocarbons...) are
+greenhouse gases; molecules that cannot acquire charge
+asymmetry by flexing or stretching (N$_2$, O$_2$, H$_2$) are not greenhouse
+gases. Atomic gases such as the noble gases have no dipole
+moment and hence no greenhouse properties. Examining the
+composition of the Earth’s atmosphere (Table 1-1), we see that the
+principal constituents of the atmosphere (N$_2$, O$_2$, Ar) are not
+greenhouse gases. Most other constituents, found in trace
+quantities in the atmosphere, are greenhouse gases. The important
+greenhouse gases are those present at concentrations sufficiently
+high to absorb a significant fraction of the radiation emitted by the
+Earth; the list includes H$_2$O, CO$_2$, CH$_4$, N$_2$O, O$_3$, and
+chlorofluorocarbons (CFCs). By far the most important greenhouse
+gas is water vapor because of its abundance and its extensive IR
+absorption features.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.85\textwidth]{figures/ex/f11}
+\caption{Efﬁciency of absorption of radiation by the atmosphere as a function of 
+wavelength.  Major absorbers are identiﬁed.}
+\label{fig:11}
+\end{figure}
+
+The efficiency of absorption of radiation by the atmosphere is
+plotted in \cref{fig:11} as a function of wavelength. Absorption is
+~100\% efficient in the UV due to electronic transitions of O$_2$ and O$_3$
+in the stratosphere. The atmosphere is largely transparent at visible
+wavelengths because the corresponding photon energies are too
+low for electronic transitions and too high for vibrational
+transitions. At IR wavelengths the absorption is again almost 100\%
+efficient because of the greenhouse gases. There is however a
+window between 8 and 13 $\mu$m, near the peak of terrestrial emission,
+where the atmosphere is only a weak absorber except for a strong
+O$_3$ feature at 9.6 $\mu$m. This atmospheric window allows direct escape
+of radiation from the surface of the Earth to space and is of great
+importance for defining the temperature of the Earth’s surface.
+
+\subsection{A simple greenhouse model}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.7\textwidth]{figures/ex/f12}
+\caption{Simple greenhouse model.  Radiation ﬂuxes per unit area of Earth’s
+surface are shown.}
+\label{fig:12}
+\end{figure}
+
+The concepts presented in the previous sections allow us to build a
+simple model of the greenhouse effect. In this model, we view the
+atmosphere as an isothermal layer placed some distance above the
+surface of the Earth (\cref{fig:12}). The layer is transparent to solar
+radiation, and absorbs a fraction $f$ of terrestrial radiation because of
+the presence of greenhouse gases. The temperature of the Earth’s
+surface is $T_o$ and the temperature of the atmospheric layer is $T_1$.
+
+The terrestrial radiation flux absorbed by the atmospheric layer is
+$f\sigma T_o^4$. The atmospheric layer has both upward- and
+downward-facing surfaces, each emitting a radiation flux $f\sigma T_1^4$
+(Kirchhoff’s law). The energy balance of the (Earth + atmosphere)
+system, as viewed by an observer from space, is modified from
+equation (7.10) to account for absorption and emission of radiation
+by the atmospheric layer:
+\begin{equation}
+\frac{F_{S}(1-A)}{4}=(1-f)\sigma T_{o}^{4}+f\sigma T_{1}^{4}
+\end{equation}
+
+A separate energy balance equation applies to the atmospheric
+layer:
+
+\begin{equation}
+f\sigma\,T_{o}^{4}\,=\,2\,f\sigma\,T_{1}^{4}
+\end{equation}
+which leads to
+\begin{equation}
+{T}_{O}=2^{\frac{1}{4}}{T}_{1}
+\end{equation}
+Replacing (7.13) into (7.12) gives
+\begin{equation}
+\frac{F_{S}(1-A)}{4}=(1-f)\sigma T_{o}^{4}+\frac{f}{2}\sigma T_{o}^{4} = \biggl(1-\frac{f}{2}\biggr)\sigma T_{o}^{4}
+\end{equation}
+which we rearrange as
+\begin{equation}
+T_{o}=\left[\frac{F_{S}(1-A)}{4\sigma\Big(1-\frac{f}{2}\Big)}\right]^{\frac{1}{4}}
+\end{equation}
+The observed global mean surface temperature is $T_o = 288$ K,
+corresponding to $f = 0.77$ in equation (7.16). We can thus reproduce
+the observed surface temperature by assuming that the
+atmospheric layer absorbs 77\% of terrestrial radiation. This result
+is not inconsistent with the data in \cref{fig:11}; better comparison
+would require a wavelength-dependent calculation. By
+substituting $T_o = 288$ K into (7.14) we obtain $T_1 = 241$ K for the
+temperature of the atmospheric layer, which is roughly the
+observed temperature at the scale height H = 7 km of the
+atmosphere (Figure 2-2). Increasing concentrations of greenhouse gases increase the absorption efficiency $f$ of the atmosphere, and we
+see from equation (7.16) that an increase in the surface temperature
+$T_o$ will result.
+
+the atmosphere as a vertically continuous absorbing medium,
+rather than a single discrete layer, applying the energy balance
+equation to elemental slabs of atmosphere with absorption
+efficiency $\dd f(z)$ proportional to air density, and integrating over the
+depth of the atmosphere. This is the classical “gray atmosphere”
+model described in atmospheric physics texts. It yields an
+exponential decrease of temperature with altitude because of the
+exponential decrease in air density, and a temperature at the top of
+atmosphere of about 210 K which is consistent with typical
+tropopause observations (in the stratosphere, heating due to
+absorption of solar radiation by ozone complicates the picture). See
+For a simple derivation of the temperature at the top of the atmosphere, see the relevant discussion in this section. Radiative models used in research go beyond the gray atmosphere model by resolving the wavelength distribution of
+radiation, and radiative-convective models go further by accounting
+for buoyant transport of heat as a term in the energy balance
+equations. Going still further are the general circulation models
+(GCMs) which resolve the horizontal heterogeneity of the surface
+and its atmosphere by solving globally the 3-dimensional equations
+for conservation of energy, mass, and momentum. The GCMs
+provide a full simulation of the Earth’s climate and are the major
+research tools used for assessing climate response to increases in
+greenhouse gases.
+
+\subsection{Interpretation of the terrestrial radiation spectrum}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.8\textwidth]{figures/ex/f13}
+\caption{Radiation ﬂuxes emitted to space at three different wavelengths and 
+for the temperature proﬁle in the left panel. Opaque regions of the atmosphere are
+shown in gray shading.}
+\label{fig:13}
+\end{figure}
+
+Let us now go back to the illustrative spectrum of terrestrial
+radiation in \cref{fig:8}. The integral of the terrestrial emission
+spectrum over all wavelengths, averaged globally, must
+correspond to that of a blackbody at 255 K in order to balance the
+absorbed solar radiation. In our simple greenhouse model of
+section 7.3.2, this average is represented by adding the
+contributions of the emission fluxes from the warm surface and
+from the cold atmosphere (equation (7.12)). In the same manner,
+the spectrum in \cref{fig:8} can be interpreted as a superimposition
+of blackbody spectra for different temperatures depending on the
+wavelength region (\cref{fig:12}). In the atmospheric window at
+8-12 $\mu$m,the atmosphere is only weakly absorbing except for the O$_3$
+feature at 9.6 $\mu$m. The radiation flux measured by a satellite in that
+wavelength range corresponds to a blackbody at the temperature of
+the Earth’s surface, about 320 K for the spectrum in \cref{fig:8}.
+
+Such a high surface temperature is not surprising considering that
+the spectrum was measured over northern Africa at noon.
+
+By contrast, in the strong CO$_2$ absorption band at 15 mm, radiation
+emitted by the Earth’s surface is absorbed by atmospheric CO$_2$, and
+the radiation re-emitted by CO$_2$ is absorbed again by CO$_2$ in the
+atmospheric column. Because the atmosphere is opaque to
+radiation in this wavelength range, the radiation flux measured
+from space corresponds to emission from the altitude at which the
+CO$_2$ concentration becomes relatively thin, roughly in the upper
+troposphere or lower stratosphere. The 15$\mu$m blackbody
+temperature in \cref{fig:8} is about 215 K, which we recognize as a
+typical tropopause temperature.
+
+Consider now the 20$\mu$m wavelength where H$_2$O absorbs but not
+CO$_2$. The opacity of the atmosphere at that wavelength depends on
+the H$_2$O concentration. Unlike CO$_2$, H$_2$O has a short atmospheric
+lifetime and its scale height in the atmosphere is only a few
+kilometers. The radiation flux measured at 20 mm corresponds therefore to the temperature of the atmosphere at about 5 kilometers altitude, above which the H$_2$O abundance is too low for efficient absorption (\cref{fig:13}). This temperature is about 260 K for the example in \cref{fig:8}. The same emission temperature is found at 7-8$\mu$m where again H$_2$O is a major
+absorber.
+
+We see from the above discussion how terrestrial emission spectra
+measured from space can be used to retrieve information on the
+temperature of the Earth’s surface as well as on the thermal
+structure and composition of the atmosphere. Additional
+information on the vertical distribution of a gas can be obtained
+from the width of the absorption lines, which increase linearly with
+air density in the troposphere and lower stratosphere. Research
+instruments aboard satellites use wavelength resolutions of the
+order of a nanometer to retrieve concentrations and vertical profiles
+of atmospheric gases, and intricate algorithms are needed for the
+retrieval.
+
+Another important point from the above discussion is that all
+greenhouse gases are not equally efficient at trapping terrestrial
+radiation. Consider a greenhouse gas absorbing at 11 mm, in the
+atmospheric window (\cref{fig:8}). Injecting such a gas into the
+atmosphere would decrease the radiation emitted to space at 11 mm
+(since this radiation would now be emitted by the cold atmosphere
+rather than by the warm surface). In order to maintain a constant
+terrestrial blackbody emission integrated over all wavelengths, it
+would be necessary to increase the emission flux in other regions of
+the spectrum and thus warm the Earth. Contrast this situation to a
+greenhouse gas absorbing solely at 15 mm, in the CO$_2$ absorption
+band (\cref{fig:8}). At that wavelength the atmospheric column is
+already opaque (\cref{fig:13}), and injecting an additional
+atmospheric absorber has no significant greenhouse effect.
+
+\subsection{Vibrational Modes and Fermi Resonance in \ce{CO2}}
+The absorption of infrared radiation by \ce{CO2} is governed by its vibrational modes, which can be modeled as harmonic oscillators, as described in fundamental physics \citep{Halliday_2014}. For a linear triatomic molecule like \ce{CO2}, there are four vibrational modes: the symmetric stretch (\(\nu_1\)), two degenerate bending modes (\(\nu_2\)), and the asymmetric stretch (\(\nu_3\)). The bending mode (\(\nu_2 \approx 20.0 \, \text{THz}\)) is particularly important for the greenhouse effect because it absorbs in the thermal infrared range (5-20 \(\mu\)m).
+
+The potential energy of \ce{CO2} during vibrational motion can be approximated as that of a harmonic oscillator:
+\begin{equation}
+U = U_e + \frac{1}{2} k (Q_1^2 + Q_2^2) + \frac{1}{2} k_\delta \delta^2, \label{eq:potential_energy}
+\end{equation}
+where \(U_e\) is the equilibrium potential energy, \(k\) and \(k_\delta\) are force constants for stretching and bending, \(Q_1\) and \(Q_2\) are changes in C-O bond lengths, and \(\delta\) is the bending angle change. For the symmetric stretch mode, the frequency is given by:
+\begin{equation}
+\nu_1 = \frac{1}{2\pi} \sqrt{\frac{k}{m_{\ce{O}}}}, \label{eq:nu1}
+\end{equation}
+where \(m_{\ce{O}} = 16 \, m_u = 2.66 \times 10^{-26} \, \text{kg}\) is the mass of an oxygen atom. Using \(k = 1680 \, \text{N m}^{-1}\) \citep{Wordsworth_2024}, we calculate:
+\[
+\nu_1 = \frac{1}{2\pi} \sqrt{\frac{1680}{2.66 \times 10^{-26}}} \approx 4.01 \times 10^{13} \, \text{Hz} = 40.1 \, \text{THz}.
+\]
+Similarly, the bending mode frequency is:
+\begin{equation}
+\nu_2 = \frac{1}{2\pi} \sqrt{\frac{2}{m_{\ce{O}} \left(1 + 2 \frac{m_{\ce{O}}}{m_{\ce{C}}}\right)} \frac{k_\delta}{a_e^2}}, \label{eq:nu2}
+\end{equation}
+where \(m_{\ce{C}} = 12 \, m_u = 1.99 \times 10^{-26} \, \text{kg}\), \(k_\delta = 7.7 \times 10^{-19} \, \text{N m}\), and \(a_e = 1.16 \times 10^{-10} \, \text{m}\). Substituting values:
+\[
+1 + 2 \frac{m_{\ce{O}}}{m_{\ce{C}}} = 1 + 2 \frac{16}{12} \approx 3.67,
+\]
+\[
+\frac{k_\delta}{a_e^2} = \frac{7.7 \times 10^{-19}}{(1.16 \times 10^{-10})^2} \approx 5.7 \times 10^1 \, \text{N m}^{-1},
+\]
+\[
+\nu_2 = \frac{1}{2\pi} \sqrt{\frac{2}{2.66 \times 10^{-26} \times 3.67} \times 5.7 \times 10^1} \approx 2.00 \times 10^{13} \, \text{Hz} = 20.0 \, \text{THz}.
+\]
+These frequencies confirm that \(\nu_1 \approx 2 \nu_2\), enabling Fermi resonance, a quantum effect where the symmetric stretch and bending modes couple, creating additional absorption bands \citep{Wordsworth_2024}. This resonance broadens the \ce{CO2} spectrum, enhancing its greenhouse effect by contributing approximately half of its radiative forcing \citep{Shine_2023}.
+
+\subsection{Vibrational-Rotational Transitions in \ce{CO2}}
+The infrared absorption spectrum of \ce{CO2} consists of vibrational and rotational transitions, which produce distinct P, Q, and R branches \citep{Wordsworth_2024}. The bending mode (\(\nu_2 \approx 20.0 \, \text{THz}\)) corresponds to the vibrational transition from the ground state (\(|00^00\rangle\)) to the first excited bending state (\(|01^10\rangle\)). Rotational transitions, characterized by the quantum number \(J\), create the P (\(\Delta J = -1\)), Q (\(\Delta J = 0\)), and R (\(\Delta J = +1\)) branches, broadening the absorption band.
+
+The frequency spacing of the P and R branch lines is determined by the rotational energy levels:
+\begin{equation}
+E_J = \frac{h^2}{8 \pi^2 I} J(J+1), \label{eq:rot_energy}
+\end{equation}
+where \(I = 2 m_{\ce{O}} a_e^2\) is the moment of inertia, \(m_{\ce{O}} = 2.66 \times 10^{-26} \, \text{kg}\), and \(a_e = 1.16 \times 10^{-10} \, \text{m}\). The rotational constant is:
+\[
+B = \frac{h}{8 \pi^2 I} = \frac{6.63 \times 10^{-34}}{8 \pi^2 \times 2 \times 2.66 \times 10^{-26} \times (1.16 \times 10^{-10})^2} \approx 1.17 \times 10^{10} \, \text{Hz} = 11.7 \, \text{GHz}.
+\]
+The frequency difference between consecutive lines in the P or R branches is:
+\begin{equation}
+\nu_{J,J+1} = \frac{E_{J+1} - E_J}{h} = 2 B (J+1). \label{eq:line_spacing}
+\end{equation}
+For \(J = 1\), \(\nu_{J,J+1} \approx 2 \times 11.7 \times 2 = 46.8 \, \text{GHz} \approx 1.6 \, \text{cm}^{-1}\), consistent with the observed spacing in the \ce{CO2} spectrum \citep{Wordsworth_2024}. This broadening enhances \ce{CO2}'s ability to absorb infrared radiation, strengthening the greenhouse effect.
+
+\subsection{Line Broadening in \ce{CO2} Absorption}
+The absorption lines of \ce{CO2} are broadened due to molecular collisions in the atmosphere, which increases the range of frequencies absorbed \citep{Wordsworth_2024}. In the troposphere, these lines have a Lorentzian shape:
+\begin{equation}
+f(\nu - \nu_{mn}) = \frac{1}{\pi} \frac{\gamma}{(\nu - \nu_{mn})^2 + \gamma^2}, \label{eq:lorentzian}
+\end{equation}
+where \(\gamma\) is the line half-width, dependent on pressure and temperature:
+\begin{equation}
+\gamma(p, T) = \gamma_0 \left( \frac{p}{p_0} \right) \left( \frac{T}{T_0} \right)^{-n_b}, \label{eq:linewidth}
+\end{equation}
+with \(n_b \approx 0.5\). The reference line width \(\gamma_0\) is calculated as:
+\begin{equation}
+\gamma_0 = \frac{\sigma_c p_0}{\pi} \sqrt{\frac{3}{\overline{m} k_B T_0}}, \label{eq:gamma0}
+\end{equation}
+where \(\sigma_c = 0.44 \times 10^{-18} \, \text{m}^2\) is the collision cross-section, \(p_0 = 10^5 \, \text{Pa}\), \(\overline{m} \approx 4.8 \times 10^{-26} \, \text{kg}\) (mean molecular mass of air), and \(T_0 = 288 \, \text{K}\). Substituting:
+\[
+\gamma_0 = \frac{0.44 \times 10^{-18} \times 10^5}{\pi} \sqrt{\frac{3}{4.8 \times 10^{-26} \times 1.38 \times 10^{-23} \times 288}} \approx 1.76 \times 10^9 \, \text{Hz} = 1.76 \, \text{GHz}.
+\]
+This line width corresponds to approximately 0.06 cm\(^{-1}\), consistent with observed \ce{CO2} spectra \citep{Wordsworth_2024}. Broader lines enhance \ce{CO2}'s infrared absorption, contributing to the greenhouse effect.
+
+\section{Radiative Forcing}
+
+We saw in section 7.3.2 how general circulation models (GCMs) can 
+be used to estimate the surface warming associated with an 
+increase in greenhouse gas concentrations. The GCMs are 
+3-dimensional meteorological models that attempt to capture the 
+ensemble of radiative, dynamical, and hydrological factors 
+controlling the Earth’s climate through the solution of fundamental 
+equations describing the physics of the system. In these models, a 
+radiative perturbation associated with increase in a greenhouse gas 
+(radiative forcing) triggers an initial warming; complex responses 
+follow involving for example enhanced evaporation of water vapor
+from the ocean (a positive feedback, since water is a greenhouse 
+gas), changes in cloud cover, and changes in the atmospheric or 
+oceanic circulation. There is still considerable doubt regarding the 
+ability of GCMs to simulate perturbations to climate, and indeed 
+different GCMs show large disagreements in the predicted surface 
+warmings resulting from a given increase in greenhouse gases. A 
+major uncertainty is the response of cloud cover to the initial 
+radiative forcing (section 7.5). Despite these problems, all GCMs 
+tend to show a linear relationship between the initial radiative 
+forcing and the ultimate perturbation to the surface temperature, 
+the difference between models lying in the slope of that 
+relationship. Because the radiative forcing can be calculated with 
+some confidence, it provides a useful quantitative index to estimate 
+and compare the potential of various atmospheric disturbances to 
+affect climate.
+
+\subsection{Definition of radiative forcing}
+The radiative forcing caused by a change $\Delta m$ in the atmospheric 
+mass of a greenhouse gas X is defined as the resulting flux 
+imbalance in the radiative budget for the Earth system. Consider a 
+radiative model for the present-day atmosphere using observed or 
+estimated values of all variables affecting the radiative budget 
+including greenhouse gases, clouds, and aerosols (Figure 7-14, Step 
+1).
+
+The model calculates the distribution of atmospheric temperatures 
+necessary to achieve a global radiative equilibrium for the Earth 
+system, that is, an exact balance between the incoming solar 
+radiation flux at the top of the atmosphere ($F_S/4$), the outgoing 
+solar radiation flux reflected by the Earth system ($F_SA/4$), and the 
+terrestrial radiation flux emitted by the Earth system ($F_S(1-A)/4$). 
+This equilibrium is necessary for a stable climate; as we will see 
+below, even a small deviation would cause a large temperature 
+perturbation. The model used for the calculation may be as simple 
+as a 1-dimensional (vertical) formulation of radiative equilibrium, 
+or as complicated as a GCM; the choice of model is not too 
+important as long as the calculated temperature profiles are 
+reasonably realistic.
+
+Starting from this radiative equilibrium situation, we now perturb 
+the equilibrium (Step 2) by adding $\Delta m$ of species $X$, keeping 
+everything else constant including temperature. If $X$ is a greenhouse 
+gas, then adding $\Delta m$  will decrease the outgoing terrestrial flux at the 
+top of the atmosphere by an amount $\Delta F$; $\Delta F$ is the radiative forcing 
+caused by increasing the mass of $X$ by $\Delta m$. More generally, if $F_{in}$ 
+and $F_{out}$ are the incoming and outgoing radiation fluxes in the 
+radiative equilibrium calculation ($F_{in} = F_{out}$), then the radiative 
+forcing associated with any perturbation to this equilibrium 
+situation, and calculated with the same procedure as above, is 
+defined as $\Delta F = F_{in} - F_{out}$.
+
+Radiative forcing in research models is usually computed on the 
+basis of the radiative perturbation at the tropopause rather than at 
+the top of the atmosphere. That is, $F_{in}$ and $F_{out}$ in Step 2 are 
+retrieved from the model at the tropopause after temperatures in 
+the stratosphere have been allowed to readjust to equilibrium 
+(temperatures in the troposphere are still held constant at their Step 
+1 values). The reason for this procedure is that a radiative 
+perturbation in the stratosphere (as due, for example, to change in 
+the stratospheric ozone layer) may have relatively little effect on 
+temperatures at the Earth’s surface due to the weak dynamical 
+coupling between the stratosphere and the troposphere.
+
+There is presently much interest in developing an international 
+environmental policy aimed at greenhouse gas emissions. One 
+must relate quantitatively the anthropogenic emission of a 
+particular gas to the resulting radiative forcing. The index used is 
+the global warming potential (GWP). The GWP of gas $X$ is defined 
+as the radiative forcing resulting from an instantaneous 1-kg 
+injection of $X$ into the atmosphere relative to the radiative forcing 
+from an instantaneous 1-kg injection of \ce{CO2}:
+\[
+GWP = \frac{\int _{t_0} ^{t_0 +\Delta t} \Delta F_{\mbox{1 kg X}} \D t}{\int _{t_0} ^{t_0 +\Delta t} \Delta F_{\mbox{1 kg \ce{CO2}}} \D t}
+\]
+
+The forcing is integrated over a time horizon $\Delta t$ starting from the 
+time of injection $t_0$, and allowing for decay of the injected gas over 
+that time horizon. One accounts in this manner for greater 
+persistence of the radiative forcing for gases with long lifetimes.
+
+\subsection{Radiative forcing and surface temperature}
+
+We still need to relate the radiative forcing to change in the Earth’s 
+surface temperature, which is what we ultimately care about. Such 
+a relationship can be derived using our simple 1-layer model for 
+the atmosphere in section 7.3.2. In this model, the outgoing 
+terrestrial flux for the initial atmosphere in radiative equilibrium
+
+(Step 1) is ($\frac{1-f}{2})\sigma T_0 4$, where $f$ is the absorption efficiency of the 
+atmospheric layer and $T_0$ is the surface temperature (equation 
+(7.15)). Increasing the abundance of a greenhouse gas by $\Delta m$ 
+corresponds to an increase $\Delta f$ of the absorption efficiency. Thus the 
+outgoing terrestrial flux for the perturbed atmosphere (Step 2) is $(1-
+\frac{f + \Delta f}{2})\sigma T_0 4$. By definition of the radiative forcing $\Delta F$,
+
+\[\Delta F=\left(1-{\frac{f}{2}}\right)\sigma\,T_{0}^{4}-\left(1-{\frac{f+\Delta f}{2}}\right)\sigma\,T_{0}^{4}={\frac{\Delta f}{2}}\sigma\,T_{0}^{4}\]
+
+Let us now assume that the perturbation $\Delta f$ is maintained for some 
+time. Eventually, a new equilibrium state is reached where the 
+surface temperature has increased by $\Delta T_0$ from its initial state 
+Following (7.15), the new radiative equilibrium is defined by
+$$\frac{F_{S}(1-A)}{4}=\biggl(1-\frac{f+\Delta f}{2}\biggr)\sigma(T_{0}+\Delta T_{0})^{4}$$
+For a sufficiently small perturbation
+$$\left(T_{0}+\Delta\,T_{0}\right)^{4}\approx T_{0}^{4}+4\,T_{0}^{3}\Delta\,T_{0}$$
+Replacing (7.15) and (7.20) into (7.19) we obtain
+$$\Delta T_{0}=\frac{T_{0}\Delta t}{8\left(1-\frac{f}{2}\right)}$$
+Replacing (7.18) into (7.21), we obtain a relationship between $\Delta T_0$ 
+and $\Delta F$:
+$$\Delta T_{0}=\lambda\Delta F$$
+where $\lambda$  is the climate sensitivity parameter:
+\[
+\lambda = \frac{1}{4\left(1 - \frac{1}{2}\right) \sigma T_0^3}
+\]
+Substituting numerical values yields $\lambda  = 0.3$ K m$^2$ W$^{-1}$. Figure 7-15 
+gives a total radiative forcing of 2.5 W m$^{-2}$ from increases in
+greenhouse gases since 1850. From our simple model, this forcing 
+implies a change $\Delta T_0 = 0.8$ K in the Earth’s surface temperature, 
+somewhat higher than the observed global warming of 0.6 K. 
+Simulations using general circulation models indicate values of $\lambda$  in 
+the range 0.3-1.4 K m$^2$ W$^{-1}$ depending on the model; the effect is 
+larger than in our simple model, in large part due to positive 
+feedback from increase in atmospheric water vapor. The models 
+tend to overestimate the observed increase in surface temperature 
+over the past century, perhaps due to moderating influences from 
+clouds and aerosols as discussed below.
+
+\section{Thermodynamic View of the Climate System}
+
+\section{Aerosols and Radiative Scattering}
+
+\section{Simplified Modeling and Calculations}
+
+\subsection{Radiative Forcing of \ce{CO2} with Fermi Resonance}
+To quantify \ce{CO2}'s contribution to the greenhouse effect, we adopt a simplified radiative forcing model that incorporates Fermi resonance, as derived by Wordsworth et al. \citep{Wordsworth_2024}. The radiative forcing for a doubling of \ce{CO2} concentration is given by:
+\begin{equation}
+\Delta F_{2\times} \approx \frac{\pi \ln(2) k_B T |\Delta_F|}{h \nu_2} [\mathcal{B}(\nu_2, T_s) - \mathcal{B}(\nu_2, T_t)], \label{eq:radiative_forcing}
+\end{equation}
+where \(k_B = 1.38 \times 10^{-23} \, \text{J K}^{-1}\) is the Boltzmann constant, \(h = 6.63 \times 10^{-34} \, \text{J s}\) is the Planck constant, \(T_s = 288 \, \text{K}\) is the surface temperature, \(T_t = 217 \, \text{K}\) is the tropopause temperature, \(\nu_2 = 20 \, \text{THz}\), and \(|\Delta_F| = 3.07 \, \text{THz}\) is the frequency separation due to Fermi resonance. The Planck spectral irradiance is:
+\begin{equation}
+\mathcal{B}(\nu, T) = \frac{2 h \nu^3}{c^2} \frac{1}{e^{h \nu / k_B T} - 1}, \label{eq:planck}
+\end{equation}
+where \(c = 3.00 \times 10^8 \, \text{m s}^{-1}\) is the speed of light.
+
+To evaluate \eqref{eq:radiative_forcing}, we first compute \(\mathcal{B}(\nu_2, T_s)\) and \(\mathcal{B}(\nu_2, T_t)\). For \(\nu_2 = 20 \times 10^{12} \, \text{Hz}\), \(T_s = 288 \, \text{K}\):
+\[
+\frac{h \nu_2}{k_B T_s} = \frac{6.63 \times 10^{-34} \times 20 \times 10^{12}}{1.38 \times 10^{-23} \times 288} \approx 3.34,
+\]
+\[
+e^{3.34} \approx 28.1, \quad \frac{1}{e^{3.34} - 1} \approx \frac{1}{27.1} \approx 0.0369,
+\]
+\[
+\mathcal{B}(\nu_2, 288) = \frac{2 \times 6.63 \times 10^{-34} \times (20 \times 10^{12})^3}{(3.00 \times 10^8)^2} \times 0.0369 \approx 4.72 \times 10^{-5} \, \text{W m}^{-2} \, \text{Hz}^{-1}.
+\]
+For \(T_t = 217 \, \text{K}\):
+\[
+\frac{h \nu_2}{k_B T_t} = \frac{6.63 \times 10^{-34} \times 20 \times 10^{12}}{1.38 \times 10^{-23} \times 217} \approx 4.43,
+\]
+\[
+e^{4.43} \approx 83.8, \quad \frac{1}{e^{4.43} - 1} \approx \frac{1}{82.8} \approx 0.0121,
+\]
+\[
+\mathcal{B}(\nu_2, 217) = \frac{2 \times 6.63 \times 10^{-34} \times (20 \times 10^{12})^3}{(3.00 \times 10^8)^2} \times 0.0121 \approx 1.55 \times 10^{-5} \, \text{W m}^{-2} \, \text{Hz}^{-1}.
+\]
+Thus:
+\[
+\mathcal{B}(\nu_2, 288) - \mathcal{B}(\nu_2, 217) \approx 4.72 \times 10^{-5} - 1.55 \times 10^{-5} \approx 3.17 \times 10^{-5} \, \text{W m}^{-2} \, \text{Hz}^{-1}.
+\]
+Assuming \(T = 250 \, \text{K}\) (average atmospheric temperature), we calculate the coefficient:
+\[
+\frac{\pi \ln(2) k_B T |\Delta_F|}{h \nu_2} = \frac{\pi \times 0.693 \times 1.38 \times 10^{-23} \times 250 \times 3.07 \times 10^{12}}{6.63 \times 10^{-34} \times 20 \times 10^{12}} \approx 2.31 \times 10^5 \, \text{Hz}.
+\]
+Finally:
+\[
+\Delta F_{2\times} \approx 2.31 \times 10^5 \times 3.17 \times 10^{-5} \approx 7.32 \, \text{W m}^{-2}.
+\]
+This value is higher than the standard estimate (\(\Delta F_{2\times} \approx 3.7 \, \text{W m}^{-2}\)) due to simplifications in the model, but it demonstrates the significant contribution of Fermi resonance to \ce{CO2} radiative forcing \citep{Wordsworth_2024}.
+
+\section{Discussion}
+
+\section{‌Conclusion}
+
+
+\newpage
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

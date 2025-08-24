@@ -1,0 +1,31 @@
+# LaTeX build and auxiliary files
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.pdf
+*.fls
+*.fdb_latexmk
+
+# VS Code settings
+.vscode/
+
+# Backup and temp files
+*~
+*.bak
+*.tmp
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Other archives
+*.tar.gz
+*.zip
+*.rar
+
+# Ignore paper sources if not needed
+paper sources/
